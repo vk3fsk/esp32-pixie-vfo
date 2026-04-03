@@ -48,6 +48,8 @@ ESP32 GND      →  GND  (both OLED and SI5351A)
 
 > **Note:** Both devices share the same I2C bus. The SI5351A default address is `0x60` and the SH1106 default address is `0x3C`. If your OLED uses `0x3D`, change the U8g2 constructor in `vfo.ino` to use `U8G2_SH1106_128X64_NONAME_F_HW_I2C` with the address override variant.
 
+For further details of I2C in general, and how it provides support for multiple devices see [I2C How SDA SCL Works](i2c.md)
+
 ### Rotary Encoder
 
 ```
